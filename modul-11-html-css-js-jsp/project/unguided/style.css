@@ -1,0 +1,152 @@
+/* ============================================================
+   style.css — Unguided Modul 11
+   Hasil Eksperimen Model Klasifikasi
+   ============================================================ */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+    margin: 0 auto;
+    padding: 24px 32px;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+/* 1. Judul utama rata tengah */
+h1 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+h2 {
+    font-size: 18px;
+    border-left: 4px solid #2f6f4e;
+    padding-left: 10px;
+    margin-top: 28px;
+}
+
+/* 2. Tabel lebih rapi: judul kolom berlatar beda, sel punya ruang dalam */
+#tabel-model {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+#tabel-model th {
+    background-color: #2f6f4e;
+    color: #ffffff;
+    padding: 10px 14px;
+    border: 1px solid #244f38;
+    text-align: center;
+}
+
+#tabel-model td {
+    padding: 10px 14px;
+    border: 1px solid #cfd8d2;
+    text-align: center;
+}
+
+/* kolom nama model rata kiri agar mudah dibaca */
+#tabel-model td:first-child {
+    text-align: left;
+}
+
+/* 3. Baris model terbaik disorot — selector menyasar SATU elemen saja */
+#baris-terbaik {
+    background-color: #d8f3dc;
+    font-weight: bold;
+}
+
+/* 4. Kata "terbaik" ditandai tanpa memecah baris (span = inline) */
+.terbaik {
+    background-color: #fff3a3;
+    font-style: italic;
+    padding: 0 4px;
+    border-radius: 3px;
+}
+
+/* 5. Form di dalam kotak abu-abu muda dengan ruang dalam dan jarak luar */
+#kotak-form {
+    background-color: #f0f0f0;
+    padding: 18px 22px;
+    margin-top: 32px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+}
+
+#kotak-form h2 {
+    margin-top: 0;
+    border-left: none;
+    padding-left: 0;
+}
+
+.baris-form {
+    margin-bottom: 14px;
+}
+
+.baris-form label {
+    display: inline-block;
+    min-width: 120px;
+    vertical-align: middle;
+}
+
+fieldset.baris-form {
+    border: 1px solid #cccccc;
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+fieldset.baris-form legend {
+    padding: 0 6px;
+    font-weight: bold;
+}
+
+input[type="text"],
+select {
+    padding: 6px 8px;
+    border: 1px solid #b9b9b9;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+#tombol-form {
+    margin-top: 6px;
+}
+
+.tombol {
+    padding: 7px 20px;
+    border: 1px solid #b9b9b9;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.tombol-reset {
+    background-color: #ffffff;
+}
+
+.tombol-kirim {
+    background-color: #2f6f4e;
+    color: #ffffff;
+    border-color: #2f6f4e;
+}
+
+/* hasil JavaScript */
+#hasil-js {
+    background-color: #f7f7f2;
+    border-left: 4px solid #2f6f4e;
+    padding: 10px 14px;
+    margin-top: 18px;
+}
+
+a {
+    color: #2f6f4e;
+}
+
+a:hover {
+    text-decoration: none;
+}
